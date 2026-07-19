@@ -1,0 +1,1 @@
+function e(e){let t=Math.round(Number(e)/2.54);return`${Math.floor(t/12)}'${t%12}"`}export{e as t};
